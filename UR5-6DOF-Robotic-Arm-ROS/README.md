@@ -220,7 +220,7 @@ The following screenshots show the UR5 robotic arm model and its visualization e
 
 ### 1. UR5 Robotic Arm Visualization
 
-![UR5 Arm Visualization](screenshots/Arm-Visualization.PNG)
+![UR5 Arm Visualization](screenshots/Arm%20Visualization.PNG)
 
 ### 2. Robot Model in RViz
 
