@@ -1,27 +1,21 @@
-<?xml version="1.0"?>
-<package format="2">
+cmake_minimum_required(VERSION 3.0.2)
 
-  <name>ur5_6dof_description</name>
-  <version>1.0.0</version>
-  <description>UR5 6-DOF robotic arm description and visualization using ROS Noetic.</description>
+project(ur5_6dof_description)
 
-  <maintainer email="YOUR_EMAIL@example.com">Mahrukh Owais</maintainer>
+find_package(catkin REQUIRED)
 
-  <license>MIT</license>
+catkin_package()
 
-  <url type="repository">https://github.com/maharukhh/ROS_ubuntu</url>
+include_directories(
+  ${catkin_INCLUDE_DIRS}
+)
 
-  <author>Mahrukh Owais</author>
+install(
+  DIRECTORY launch rviz urdf meshes
+  DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION}
+)
 
-  <buildtool_depend>catkin</buildtool_depend>
-
-  <exec_depend>joint_state_publisher_gui</exec_depend>
-  <exec_depend>robot_state_publisher</exec_depend>
-  <exec_depend>rviz</exec_depend>
-  <exec_depend>tf</exec_depend>
-  <exec_depend>xacro</exec_depend>
-
-  <export>
-  </export>
-
-</package>
+install(
+  FILES package.xml
+  DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION}
+)
