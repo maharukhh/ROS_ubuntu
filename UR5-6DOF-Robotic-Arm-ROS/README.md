@@ -96,7 +96,7 @@ UR5-6DOF-Robotic-Arm-ROS/
 │   └── UR5 RViz configuration
 │
 ├── screenshots/
-│   ├── Arm-Visualization.png
+│   ├── Arm-Visualization.PNG
 │   ├── Capture.PNG
 │   └── Global Display Settings.PNG
 │
