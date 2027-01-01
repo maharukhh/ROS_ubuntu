@@ -67,7 +67,6 @@ Smart_Rescue_Robot_GitHub/
         ├── system_block_diagram.png
         ├── assembled_robot_front_view.jpg
         ├── assembled_robot_top_view.jpg
-        └── ...report screenshots
 ```
 
 ## Circuit and project photographs
