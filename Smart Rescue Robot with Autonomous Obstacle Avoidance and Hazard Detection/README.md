@@ -201,4 +201,3 @@ The project report records successful ROS package build and launch, serial commu
 - [L298 datasheet](https://www.st.com/resource/en/datasheet/l298.pdf)
 - [HC-SR04 module reference](https://www.elecfreaks.com/learn-en/microbitKit/For%20microbit/HC-SR04.html)
 
-Robotic System & Programming Lab — Bahria University.
