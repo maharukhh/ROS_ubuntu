@@ -1,0 +1,13 @@
+<launch>
+  <node pkg="robot_guard" type="robot_guard.py" name="robot_guard" output="screen">
+    <param name="port" value="/dev/ttyACM0"/>
+    <param name="baud" value="115200"/>
+    <param name="stop_distance_cm" value="25.0"/>
+    <param name="turn_time_sec" value="0.6"/>
+    <param name="back_time_sec" value="0.4"/>
+    <param name="servo_left_angle" value="150"/>
+    <param name="servo_right_angle" value="30"/>
+    <param name="servo_center_angle" value="90"/>
+    <param name="start_enabled" value="true"/>
+  </node>
+</launch>
